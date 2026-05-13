@@ -1,0 +1,350 @@
+/* Import Modern Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700&display=swap');
+
+/* Global Reset & Theme */
+body {
+    background-color: #050a12 !important;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.stApp {
+    background: transparent !important;
+    color: #f8fafc;
+}
+
+/* Hide default Streamlit elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Custom Glassmorphism Card styling */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.glass-card:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateY(-5px);
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.2rem;
+    text-align: center;
+    background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem !important;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 6rem; /* Maximum impact */
+    color: white !important;
+    -webkit-text-fill-color: white !important;
+    margin-bottom: 0.5rem;
+    font-weight: 800;
+    text-shadow: 0 0 40px rgba(0, 210, 255, 0.5);
+    letter-spacing: -2px;
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    color: #cbd5e1 !important; /* Brighter grey for better legibility */
+    margin-bottom: 2.5rem;
+    max-width: 650px;
+}
+
+/* Skill Tags */
+.skill-tag {
+    display: inline-block;
+    background: rgba(0, 210, 255, 0.05);
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    color: #f8fafc;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin: 0.3rem;
+    transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+    background: rgba(0, 210, 255, 0.15);
+    border-color: #00d2ff;
+    color: #00d2ff;
+}
+
+.timeline-date {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    background: rgba(0, 210, 255, 0.1);
+    color: #00d2ff;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-role {
+    font-size: 1.3rem;
+    margin-bottom: 0.1rem;
+    color: #f8fafc;
+}
+
+.timeline-company {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.timeline-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 10px;
+}
+
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    top: 0;
+    bottom: 0;
+    left: 20px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 50px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 11px;
+    top: 30px;
+    width: 20px;
+    height: 20px;
+    background: #050a12;
+    border: 3px solid #00d2ff;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-content {
+    margin-bottom: 1.5rem;
+}
+
+.duty-list {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding-left: 1.2rem;
+}
+
+.duty-list li {
+    margin-bottom: 0.4rem;
+}
+
+/* Gradients for text */
+.gradient-text {
+    background: -webkit-linear-gradient(45deg, #00d2ff, #3a7bd5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Contact Item */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-icon {
+    background: rgba(0, 210, 255, 0.1);
+    color: #00d2ff;
+    padding: 0.8rem;
+    border-radius: 12px;
+    font-size: 1.2rem;
+}
+
+.contact-detail a {
+    color: #f8fafc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-detail a:hover {
+    color: #00d2ff;
+}
+
+/* Horizontal line */
+hr {
+    border-color: rgba(255,255,255,0.1);
+}
+
+/* --- LIVE BACKGROUND EFFECTS --- */
+.bg-orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(100px);
+    z-index: -100;
+    opacity: 0.45;
+    animation: float 20s infinite ease-in-out alternate;
+    pointer-events: none;
+}
+
+.orb-1 {
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 210, 255, 0.4) 0%, transparent 70%);
+    top: -10%;
+    right: -10%;
+    animation-delay: 0s;
+}
+
+.orb-2 {
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(58, 123, 213, 0.3) 0%, transparent 70%);
+    bottom: -15%;
+    left: -10%;
+    animation-delay: -5s;
+    animation-direction: alternate-reverse;
+}
+
+.orb-3 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0, 210, 255, 0.2) 0%, transparent 70%);
+    top: 40%;
+    left: 10%;
+    animation-delay: -10s;
+}
+
+@keyframes float {
+    0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+    33% { transform: translate(150px, 80px) rotate(120deg) scale(1.1); }
+    66% { transform: translate(-80px, 150px) rotate(240deg) scale(0.9); }
+    100% { transform: translate(0, 0) rotate(360deg) scale(1); }
+}
+
+.mouse-glow {
+    position: fixed;
+    top: 0; left: 0;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(0, 210, 255, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: -90;
+    opacity: 0.6;
+    transition: opacity 0.5s ease;
+}
+
+/* Pure CSS Moving Particles */
+.particles-container {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -95;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    background: rgba(0, 210, 255, 0.3);
+    border-radius: 50%;
+    animation: move-particle 20s infinite linear;
+}
+
+@keyframes move-particle {
+    from { transform: translateY(0) translateX(0); }
+    to { transform: translateY(-100vh) translateX(50px); }
+}
+/* Dynamic Canvas Background */
+.canvas-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -91;
+    pointer-events: none;
+}
+
+/* --- CONTACT SECTION REFINEMENTS --- */
+#get-in-touch {
+    padding-top: 4rem;
+}
+
+.contact-card-wrapper {
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contact-card-wrapper:hover {
+    transform: translateY(-8px);
+}
+
+.contact-card-wrapper:hover .glass-card {
+    background: rgba(0, 210, 255, 0.1) !important;
+    border-color: rgba(0, 210, 255, 0.4) !important;
+    box-shadow: 0 15px 45px rgba(0, 210, 255, 0.2);
+}
+
+/* WhatsApp Button Pulse */
+@keyframes pulse-green {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.whatsapp-pulse {
+    animation: pulse-green 2s infinite;
+}
+
+/* --- PROFILE IMAGE BLOB --- */
+.profile-blob {
+    width: 300px;
+    height: 300px;
+    background: #00d2ff;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    overflow: hidden;
+    animation: blob-animate 10s linear infinite;
+    border: 5px solid #00d2ff;
+    box-shadow: 0 0 40px rgba(0, 210, 255, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-blob img {
+    width: 105%;
+    height: 105%;
+    object-fit: cover;
+}
+
+@keyframes blob-animate {
+    0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+    50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+}
